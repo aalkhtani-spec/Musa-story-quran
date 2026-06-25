@@ -1,0 +1,1479 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأنس والسلوى في قصة كليم الله موسى - إعداد أنس القحطاني</title>
+    <!-- Tailwind CSS for rich responsive styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Alpine.js for lightweight robust interactivity -->
+    <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <!-- Google Fonts for premium arabic typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome for rich semantic icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        holyEmerald: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            200: '#bbf7d0',
+                            800: '#064e3b',
+                            900: '#022c22',
+                            brand: '#0a3d30',
+                        },
+                        holyGold: {
+                            100: '#fef9c3',
+                            500: '#eab308',
+                            600: '#ca8a04',
+                            700: '#a16207',
+                            brand: '#c5a85a',
+                        },
+                        parchment: {
+                            50: '#fdfcf7',
+                            100: '#f9f6e9',
+                            200: '#f3edd0',
+                            300: '#e7dba1',
+                            900: '#433d1c',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Tajawal', 'sans-serif'],
+                        serif: ['Amiri', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: #f7f5ee;
+            background-image: radial-gradient(#e7dba1 0.5px, transparent 0.5px), radial-gradient(#e7dba1 0.5px, #f7f5ee 0.5px);
+            background-size: 20px 20px;
+            background-position: 0 0, 10px 10px;
+        }
+        .scroller::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        .scroller::-webkit-scrollbar-track {
+            background: #f3edd0;
+        }
+        .scroller::-webkit-scrollbar-thumb {
+            background: #c5a85a;
+            border-radius: 3px;
+        }
+        .custom-shadow {
+            box-shadow: 0 4px 20px -2px rgba(10, 61, 48, 0.1);
+        }
+        .quran-verse {
+            font-family: 'Amiri', serif;
+            line-height: 2.2;
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased min-h-screen flex flex-col">
+
+    <div x-data="infographicApp()" class="flex-grow flex flex-col">
+        
+        <!-- Header Banner (Premium Islamic Aesthetic, No email, with verbatim document mention) -->
+        <header class="relative bg-gradient-to-b from-holyEmerald-900 via-holyEmerald-brand to-[#041e18] text-white border-b-4 border-holyGold-brand overflow-hidden custom-shadow">
+            <!-- Sophisticated inline SVG Islamic geometric pattern overlay -->
+            <div class="absolute inset-0 opacity-[0.04] mix-blend-overlay pointer-events-none bg-repeat bg-[size:45px_45px]" style="background-image: url('data:image/svg+xml;utf8,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;45&quot; height=&quot;45&quot; viewBox=&quot;0 0 45 45&quot;><path d=&quot;M22.5 0 L28 17 L45 22.5 L28 28 L22.5 45 L17 28 L0 22.5 L17 17 Z M22.5 12 L25.5 19.5 L33 22.5 L25.5 25.5 L22.5 33 L19.5 25.5 L12 22.5 L19.5 19.5 Z&quot; fill=&quot;%23ffffff&quot;/></svg>');"></div>
+            
+            <!-- Golden Top Thin Ribbon -->
+            <div class="h-1 bg-gradient-to-r from-holyGold-brand via-holyGold-100 to-holyGold-brand"></div>
+
+            <div class="max-w-6xl mx-auto px-4 py-10 relative z-10">
+                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+                    
+                    <!-- Title and Details Container -->
+                    <div class="flex-grow max-w-4xl space-y-4">
+                        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-holyGold-brand/10 border border-holyGold-brand/35 text-holyGold-brand text-xs font-bold shadow-sm animate-pulse">
+                            <i class="fa-solid fa-scroll text-sm"></i>
+                            <span class="tracking-wide">دليل قرآني منهجي تفاعلي شامل لجميع نصوص الآيات والمصادر</span>
+                        </div>
+                        
+                        <h1 class="text-3xl sm:text-4xl md:text-5xl font-black font-serif text-holyGold-brand leading-tight drop-shadow-[0_2px_4px_rgba(0,0,0,0.5)]">
+                            الأنس والسلوى في قصة كليم الله موسى
+                        </h1>
+                        
+                        <p class="text-emerald-100 text-sm md:text-base leading-relaxed max-w-3xl">
+                            رصد تسلسلي منهجي تفاعلي لقصة سيدنا موسى عليه السلام وبني إسرائيل في القرآن الكريم، مستوحى من دراسة وملف <span class="font-bold text-white underline decoration-holyGold-brand decoration-2 underline-offset-4">"الأُنسُ والسلوى في قصة كليم الله موسى.pdf"</span>.
+                        </p>
+                        
+                        <!-- Premium Style Methodology Disclaimer Card -->
+                        <div class="p-5 bg-black/25 backdrop-blur-md rounded-2xl border-r-4 border-holyGold-brand border-y border-l border-holyGold-brand/15 shadow-inner text-emerald-50 leading-relaxed max-w-3xl">
+                            <div class="font-bold text-holyGold-brand flex items-center gap-2 mb-2 text-xs md:text-sm">
+                                <i class="fa-solid fa-scale-balanced text-sm animate-pulse"></i>
+                                <span>تنبيه منهجي وإيضاح علمي هام:</span>
+                            </div>
+                            <p class="text-[11px] md:text-[13px] text-emerald-100/90 leading-relaxed font-sans">
+                                هذا العمل جمعٌ وترتيبٌ اجتهادي لمواضع قصة موسى عليه السلام في القرآن الكريم، غرضه مساعدة القارئ على ربط الأحداث وفهم المسار العام للقصة. وما لم يرد ترتيبه صريحًا في النص القرآني فقد رُتّب بحسب القرائن وأقوال أهل التفسير، دون الجزم بما لم يثبت فيه نص قاطع.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Author Premium Badge -->
+                    <div class="shrink-0 lg:self-center">
+                        <div class="relative group">
+                            <!-- Outer Elegant Glow -->
+                            <div class="absolute -inset-1 bg-gradient-to-r from-holyGold-brand to-emerald-500 rounded-2xl blur opacity-25 group-hover:opacity-40 transition duration-300"></div>
+                            
+                            <!-- Main Badge Body -->
+                            <div class="relative bg-gradient-to-br from-[#0c4e3f] to-[#04281e] p-6 rounded-2xl border-2 border-holyGold-brand/40 shadow-2xl flex items-center gap-4 min-w-[280px]">
+                                <div class="relative">
+                                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-holyGold-brand to-holyGold-100 flex items-center justify-center text-holyEmerald-brand shadow-lg border border-white/20">
+                                        <i class="fa-solid fa-user-tie text-2xl text-holyEmerald-brand"></i>
+                                    </div>
+                                    <span class="absolute -bottom-1 -left-1 w-5 h-5 bg-holyGold-brand rounded-full flex items-center justify-center border border-[#0c4e3f] shadow-md">
+                                        <i class="fa-solid fa-circle-check text-[10px] text-[#052d24]"></i>
+                                    </span>
+                                </div>
+                                <div class="space-y-1">
+                                    <span class="block text-[10px] font-bold uppercase tracking-wider text-emerald-300/80">بحث وجمع وإعداد</span>
+                                    <h4 class="text-lg font-black text-white font-sans tracking-wide">أنس القحطاني</h4>
+                                    <div class="flex items-center gap-1.5 text-[10px] text-holyGold-brand font-medium">
+                                        <i class="fa-solid fa-award"></i>
+                                        <span>التدبر والتوثيق القرآني</span>
+                                    </div>
+                                    <!-- WhatsApp Direct Contact Badge -->
+                                    <a href="https://wa.me/966533959982" target="_blank" class="flex items-center gap-1.5 text-[11px] text-emerald-100 hover:text-green-400 transition-all duration-200 mt-2 bg-emerald-900/50 hover:bg-emerald-950/80 px-2.5 py-1 rounded-lg border border-emerald-700/40 shadow-inner group/wa" title="راسلني مباشرة على واتساب لإرسال الملاحظات">
+                                        <i class="fa-brands fa-whatsapp text-green-400 text-sm group-hover/wa:scale-110 transition-transform"></i>
+                                        <span class="text-emerald-200">للملاحظات:</span>
+                                        <span dir="ltr" class="font-sans font-bold text-white tracking-wide">0533959982</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </header>
+
+        <main class="flex-grow max-w-6xl w-full mx-auto px-4 py-8">
+
+            <!-- Dashboard Quick Statistics -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+                <div class="bg-white p-4 rounded-xl border border-parchment-200 custom-shadow flex items-center gap-4 transition duration-300 hover:scale-105">
+                    <div class="w-11 h-11 rounded-lg bg-emerald-50 text-holyEmerald-brand flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-folder-tree"></i>
+                    </div>
+                    <div>
+                        <span class="block text-xs text-slate-400 font-medium">مراحل رئيسية</span>
+                        <span class="text-xl md:text-2xl font-black text-holyEmerald-brand">4 مراحل</span>
+                    </div>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-parchment-200 custom-shadow flex items-center gap-4 transition duration-300 hover:scale-105">
+                    <div class="w-11 h-11 rounded-lg bg-amber-50 text-holyGold-700 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-bookmark"></i>
+                    </div>
+                    <div>
+                        <span class="block text-xs text-slate-400 font-medium font-bold">إجمالي الأحداث</span>
+                        <span class="text-xl md:text-2xl font-black text-holyEmerald-brand" x-text="getTotalEventsCount()"></span>
+                    </div>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-parchment-200 custom-shadow flex items-center gap-4 transition duration-300 hover:scale-105">
+                    <div class="w-11 h-11 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <div>
+                        <span class="block text-xs text-slate-400 font-medium font-bold">سور مرجعية</span>
+                        <span class="text-xl md:text-2xl font-black text-holyEmerald-brand" x-text="getUniqueSurahsCount()"></span>
+                    </div>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-parchment-200 custom-shadow flex items-center gap-4 transition duration-300 hover:scale-105">
+                    <div class="w-11 h-11 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                    <div>
+                        <span class="block text-xs text-slate-400 font-medium font-bold">المطابقة للبحث</span>
+                        <span class="text-xl md:text-2xl font-black text-purple-800" x-text="getFilteredCount()"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-5 rounded-2xl border border-parchment-200 shadow-sm mb-8">
+                <div class="flex flex-col gap-5">
+                    
+                    <!-- Search & View Mode Switcher -->
+                    <div class="flex flex-col lg:flex-row gap-4 items-stretch justify-between">
+                        <!-- Search Box -->
+                        <div class="relative flex-grow">
+                            <span class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none text-slate-400">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </span>
+                            <input 
+                                type="text" 
+                                x-model="searchQuery" 
+                                placeholder="ابحث عن حدث، كلمة من آية، شخصية (مثال: اليم، السحرة، السامري، التيه)..." 
+                                class="w-full pl-4 pr-10 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-holyEmerald-brand focus:border-transparent bg-slate-50 text-sm transition"
+                            />
+                            <button x-show="searchQuery" @click="searchQuery = ''" class="absolute inset-y-0 left-0 flex items-center pl-3 text-slate-400 hover:text-slate-600">
+                                <i class="fa-solid fa-circle-xmark"></i>
+                            </button>
+                        </div>
+
+                        <!-- View Switcher -->
+                        <div class="flex items-center gap-1 bg-slate-100 p-1.5 rounded-xl border border-slate-200 self-center lg:self-auto">
+                            <button 
+                                @click="viewMode = 'timeline'" 
+                                :class="viewMode === 'timeline' ? 'bg-white text-holyEmerald-brand font-bold shadow-sm' : 'text-slate-500 hover:text-slate-800'"
+                                class="px-4 py-2 rounded-lg text-xs transition duration-200 flex items-center gap-2"
+                            >
+                                <i class="fa-solid fa-route"></i>
+                                <span>عرض الجدول الزمني</span>
+                            </button>
+                            <button 
+                                @click="viewMode = 'grid'" 
+                                :class="viewMode === 'grid' ? 'bg-white text-holyEmerald-brand font-bold shadow-sm' : 'text-slate-500 hover:text-slate-800'"
+                                class="px-4 py-2 rounded-lg text-xs transition duration-200 flex items-center gap-2"
+                            >
+                                <i class="fa-solid fa-grip"></i>
+                                <span>عرض المجموعات</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Surah Quick Filters (Horizontally Scrollable Chips) -->
+                    <div>
+                        <span class="block text-xs font-semibold text-slate-500 mb-2 flex items-center gap-1">
+                            <i class="fa-solid fa-filter"></i>
+                            <span>تصفية سريعة بحسب السورة القرآنية:</span>
+                        </span>
+                        <div class="flex flex-wrap gap-1.5 max-h-28 overflow-y-auto scroller p-1">
+                            <button 
+                                @click="selectedSurah = ''"
+                                :class="selectedSurah === '' ? 'bg-holyEmerald-brand text-white border-holyEmerald-brand' : 'bg-slate-50 text-slate-600 hover:bg-slate-100 border-slate-200'"
+                                class="px-3 py-1 rounded-full text-xs border transition duration-200 font-medium"
+                            >
+                                الكل
+                            </button>
+                            <template x-for="surahName in getSurahList()" :key="surahName">
+                                <button 
+                                    @click="toggleSurahFilter(surahName)"
+                                    :class="selectedSurah === surahName ? 'bg-holyGold-brand text-holyEmerald-900 border-holyGold-brand font-bold shadow-sm' : 'bg-slate-50 text-slate-600 hover:bg-slate-100 border-slate-200'"
+                                    class="px-3 py-1 rounded-full text-xs border transition duration-200 flex items-center gap-1.5"
+                                >
+                                    <span x-text="'سورة ' + surahName"></span>
+                                    <span class="bg-slate-200/60 text-slate-700 px-1.5 py-0.2 rounded-full text-[10px]" x-text="getSurahEventCount(surahName)"></span>
+                                </button>
+                            </template>
+                        </div>
+                    </div>
+
+                    <!-- Reset Filters Button -->
+                    <div x-show="searchQuery || selectedSurah" class="flex justify-between items-center bg-amber-50 p-3 rounded-lg border border-amber-200 text-xs text-amber-800 animate-fadeIn">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                            <span>أنت تقوم بعرض نتائج مصفاة حالياً ومحددة.</span>
+                        </div>
+                        <button @click="resetFilters()" class="text-amber-900 font-bold hover:underline flex items-center gap-1">
+                            <i class="fa-solid fa-arrow-rotate-left"></i>
+                            <span>إعادة تعيين كافة الفلاتر</span>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- TIMELINE VIEW -->
+            <div x-show="viewMode === 'timeline'" class="space-y-12 relative">
+                <!-- Outer Timeline Central line -->
+                <div class="absolute right-4 md:right-1/2 top-4 bottom-4 w-1 bg-gradient-to-b from-holyGold-brand via-holyEmerald-brand to-holyGold-brand transform translate-x-1/2 z-0 hidden md:block"></div>
+                <div class="absolute right-4 top-4 bottom-4 w-1 bg-gradient-to-b from-holyGold-brand via-holyEmerald-brand to-holyGold-brand z-0 md:hidden"></div>
+
+                <!-- Loop through Phases -->
+                <template x-for="(phase, phaseIndex) in data" :key="phase.id">
+                    <div x-show="phaseHasMatches(phase)" class="relative z-10 animate-fadeIn">
+                        
+                        <!-- Phase Header Card (Centered) -->
+                        <div class="flex justify-start md:justify-center mb-8">
+                            <div class="bg-gradient-to-r from-holyEmerald-brand to-holyEmerald-900 text-white px-6 py-4 rounded-2xl shadow-lg border-2 border-holyGold-brand text-right md:text-center max-w-xl w-full mr-10 md:mr-0">
+                                <div class="flex items-center md:justify-center gap-3 mb-1">
+                                    <span class="w-8 h-8 rounded-full bg-holyGold-brand flex items-center justify-center text-holyEmerald-brand text-xs font-bold" x-text="phaseIndex + 1"></span>
+                                    <h3 class="font-serif text-lg md:text-xl font-bold text-holyGold-brand" x-text="phase.title"></h3>
+                                </div>
+                                <p class="text-emerald-100 text-xs" x-text="phase.description"></p>
+                            </div>
+                        </div>
+
+                        <!-- Phase Events Timeline Stack -->
+                        <div class="space-y-6">
+                            <template x-for="(event, eventIndex) in phase.events" :key="event.id">
+                                <div x-show="isEventMatched(event)" class="relative flex flex-col md:flex-row items-stretch md:justify-between gap-4 md:gap-0 animate-fadeIn">
+                                    
+                                    <!-- Left element spacing (Desktop layout) -->
+                                    <div class="w-full md:w-[45%] hidden md:block" :class="eventIndex % 2 === 0 ? 'order-1' : 'order-3'"></div>
+
+                                    <!-- Middle Dot / Badge (Always in center) -->
+                                    <div class="absolute right-0 md:right-1/2 top-4 transform translate-x-1/2 z-20 order-2">
+                                        <div 
+                                            :class="eventIndex % 2 === 0 ? 'bg-holyEmerald-brand border-holyGold-brand text-holyGold-brand' : 'bg-holyGold-brand border-holyEmerald-brand text-holyEmerald-brand'" 
+                                            class="w-10 h-10 rounded-full border-4 flex items-center justify-center font-bold text-sm shadow-md cursor-pointer hover:scale-110 transition duration-200"
+                                            @click="openModal(event, phase)"
+                                            title="اضغط للتفاصيل"
+                                        >
+                                            <i class="fa-solid" :class="phase.icon"></i>
+                                        </div>
+                                    </div>
+
+                                    <!-- Right/Left Event Card -->
+                                    <div 
+                                        :class="[
+                                            eventIndex % 2 === 0 ? 'order-3 md:order-3' : 'order-3 md:order-1',
+                                            'w-full md:w-[45%] mr-12 md:mr-0'
+                                        ]"
+                                    >
+                                        <div class="bg-white p-5 rounded-xl border border-parchment-200 custom-shadow transition hover:shadow-md hover:-translate-y-1 duration-300 relative overflow-hidden">
+                                            <!-- Colored edge marker -->
+                                            <div :class="'absolute top-0 right-0 bottom-0 w-1.5 bg-gradient-to-b ' + phase.accentColor"></div>
+
+                                            <div class="flex items-start justify-between gap-3 mb-2 cursor-pointer" @click="openModal(event, phase)">
+                                                <h4 class="font-bold text-slate-800 text-sm sm:text-base hover:text-holyEmerald-brand transition" x-text="event.title"></h4>
+                                                <span class="text-[10px] text-slate-400 font-semibold px-2 py-0.5 rounded-full bg-slate-100 border shrink-0" x-text="'الخطوة ' + event.step"></span>
+                                            </div>
+
+                                            <p class="text-xs text-slate-600 mb-4 leading-relaxed cursor-pointer" @click="openModal(event, phase)" x-text="event.summary"></p>
+
+                                            <!-- Interactive Inline Quranic Verses (Displaying ALL references and their actual texts!) -->
+                                            <div class="space-y-3">
+                                                <template x-for="ref in event.references" :key="ref.surah + ref.verses">
+                                                    <div class="bg-parchment-50/80 border border-parchment-200 rounded-lg p-3">
+                                                        <div class="flex justify-between items-center mb-1.5">
+                                                            <span class="text-[10px] font-bold text-holyEmerald-brand flex items-center gap-1">
+                                                                <i class="fa-solid fa-kaaba text-holyGold-brand"></i>
+                                                                <span x-text="'سورة ' + ref.surah + ' (' + ref.verses + ')'"></span>
+                                                            </span>
+                                                            <button 
+                                                                @click="copyText(ref.text + ' [سورة ' + ref.surah + ': ' + ref.verses + ']')"
+                                                                class="text-[9px] text-holyGold-700 hover:text-holyGold-600 flex items-center gap-1"
+                                                                title="نسخ الآية الكريمة"
+                                                            >
+                                                                <i class="fa-regular fa-copy"></i>
+                                                                <span>نسخ الآية</span>
+                                                            </button>
+                                                        </div>
+                                                        <p class="quran-verse text-right text-holyEmerald-900 text-sm leading-relaxed" x-text="ref.text"></p>
+                                                    </div>
+                                                </template>
+                                            </div>
+
+                                            <!-- Click for more cue -->
+                                            <div class="mt-3 pt-2 border-t border-slate-100 flex justify-end">
+                                                <button @click="openModal(event, phase)" class="text-[10px] text-holyEmerald-brand font-bold flex items-center gap-1 hover:underline">
+                                                    <span>التفسير الكامل والتدبر</span>
+                                                    <i class="fa-solid fa-arrow-left"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </template>
+                        </div>
+
+                    </div>
+                </template>
+            </div>
+
+            <!-- GRID CARDS VIEW -->
+            <div x-show="viewMode === 'grid'" class="space-y-12">
+                <template x-for="(phase, phaseIndex) in data" :key="phase.id">
+                    <div x-show="phaseHasMatches(phase)" class="bg-white p-6 rounded-2xl border border-parchment-200 custom-shadow animate-fadeIn">
+                        
+                        <!-- Phase Header Box -->
+                        <div class="flex items-center justify-between border-b border-parchment-200 pb-4 mb-6">
+                            <div class="flex items-center gap-3">
+                                <div :class="'w-10 h-10 rounded-xl bg-gradient-to-br ' + phase.accentColor + ' text-white flex items-center justify-center text-lg shadow-sm'">
+                                    <i class="fa-solid" :class="phase.icon"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-serif text-xl font-bold text-holyEmerald-brand" x-text="phase.title"></h3>
+                                    <p class="text-xs text-slate-500" x-text="phase.description"></p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-semibold px-3 py-1 bg-parchment-100 text-parchment-900 rounded-full border border-parchment-200" x-text="'المرحلة ' + (phaseIndex + 1)"></span>
+                        </div>
+
+                        <!-- Phase Cards Grid -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                            <template x-for="event in phase.events" :key="event.id">
+                                <div 
+                                    x-show="isEventMatched(event)" 
+                                    class="p-4 rounded-xl border border-slate-100 bg-slate-50/50 hover:bg-white hover:border-parchment-300 transition-all duration-300 cursor-pointer flex flex-col justify-between custom-shadow"
+                                    @click="openModal(event, phase)"
+                                >
+                                    <div>
+                                        <div class="flex items-center justify-between gap-2 mb-3">
+                                            <span class="text-[9px] font-bold px-2 py-0.5 rounded bg-slate-200 text-slate-700" x-text="'خطوة ' + event.step"></span>
+                                            <span class="text-[10px] text-slate-400"><i class="fa-regular fa-clock"></i> تسلسلي</span>
+                                        </div>
+                                        <h4 class="font-bold text-slate-800 text-sm mb-2 hover:text-holyEmerald-brand transition" x-text="event.title"></h4>
+                                        <p class="text-xs text-slate-600 mb-4 leading-relaxed line-clamp-3" x-text="event.summary"></p>
+                                        
+                                        <!-- Inline Quranic box for Grid showing all corresponding texts -->
+                                        <div class="space-y-2 mt-2">
+                                            <template x-for="ref in event.references" :key="ref.surah">
+                                                <div class="bg-amber-50/60 border border-amber-100 rounded-lg p-2.5">
+                                                    <span class="text-[9px] font-bold text-holyEmerald-brand block mb-1" x-text="ref.surah + ' (' + ref.verses + ')'"></span>
+                                                    <p class="quran-verse text-right text-holyEmerald-900 text-xs leading-normal line-clamp-2" x-text="ref.text"></p>
+                                                </div>
+                                            </template>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Surahs Badges at bottom of card -->
+                                    <div class="border-t border-slate-100 pt-3 mt-3">
+                                        <div class="flex flex-wrap gap-1">
+                                            <template x-for="ref in event.references" :key="ref.surah">
+                                                <span 
+                                                    :class="selectedSurah === ref.surah ? 'bg-holyGold-brand text-holyEmerald-900 border-holyGold-brand font-bold' : 'bg-emerald-50 text-holyEmerald-800 border-emerald-100'"
+                                                    class="px-2 py-0.5 rounded border text-[10px] flex items-center gap-1"
+                                                >
+                                                    <span x-text="ref.surah + ' (' + ref.verses + ')'"></span>
+                                                </span>
+                                            </template>
+                                        </div>
+                                    </div>
+                                </div>
+                            </template>
+                        </div>
+
+                    </div>
+                </template>
+            </div>
+
+            <!-- No Results State -->
+            <div x-show="getFilteredCount() === 0" class="text-center py-16 bg-white rounded-2xl border border-slate-100 custom-shadow animate-fadeIn">
+                <div class="w-20 h-20 bg-amber-50 rounded-full flex items-center justify-center text-holyGold-600 mx-auto mb-4 border border-amber-200">
+                    <i class="fa-solid fa-circle-question text-3xl"></i>
+                </div>
+                <h3 class="text-lg font-bold text-slate-800 mb-2">عذراً، لم نجد أي نتائج مطابقة لبحثك</h3>
+                <p class="text-slate-500 text-sm max-w-md mx-auto mb-6">احرص على كتابة الكلمات بالتشكيل الصحيح أو جرب تصفية نتائجك بالسور الكبرى كالبقرة والأعراف.</p>
+                <button @click="resetFilters()" class="px-5 py-2.5 bg-holyEmerald-brand text-white rounded-xl text-xs font-bold hover:bg-holyEmerald-800 transition">
+                    عرض جميع أحداث القصة
+                </button>
+            </div>
+
+        </main>
+
+        <!-- Event Detail Modal Backdrop & Container -->
+        <div 
+            x-show="modalOpen" 
+            class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm"
+            x-transition:enter="transition ease-out duration-300"
+            x-transition:enter-start="opacity-0"
+            x-transition:enter-end="opacity-100"
+            x-transition:leave="transition ease-in duration-200"
+            x-transition:leave-start="opacity-100"
+            x-transition:leave-end="opacity-0"
+            @click.self="closeModal()"
+            style="display: none;"
+        >
+            <!-- Modal Box -->
+            <div 
+                x-show="modalOpen"
+                class="bg-white rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto scroller border-2 border-holyGold-brand shadow-2xl relative"
+                x-transition:enter="transition ease-out duration-300 transform scale-95"
+                x-transition:enter-start="opacity-0 scale-90"
+                x-transition:enter-end="opacity-100 scale-100"
+                x-transition:leave="transition ease-in duration-200 transform scale-100"
+                x-transition:leave-start="opacity-100 scale-100"
+                x-transition:leave-end="opacity-0 scale-95"
+            >
+                <!-- Top Header Banner of Modal -->
+                <div :class="'p-6 text-white bg-gradient-to-r ' + (activeEventPhase ? activeEventPhase.accentColor : 'from-holyEmerald-brand to-holyEmerald-900')">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="inline-block bg-white/20 text-white text-[10px] font-bold px-2 py-0.5 rounded mb-2" x-text="activeEventPhase ? activeEventPhase.title : ''"></span>
+                            <h3 class="text-xl font-bold font-serif text-holyGold-brand" x-text="activeEvent ? activeEvent.title : ''"></h3>
+                        </div>
+                        <button @click="closeModal()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Modal Body Content -->
+                <div class="p-6 space-y-6">
+                    
+                    <!-- Quranic Verses Display in Modal (Displaying all verses for all sources with separate Copy buttons) -->
+                    <div>
+                        <h4 class="text-xs font-semibold text-slate-400 mb-3 flex items-center gap-1">
+                            <i class="fa-solid fa-book-quran"></i>
+                            <span>نصوص الآيات الكريمة المرجعية لجميع المصادر بالتشكيل:</span>
+                        </h4>
+                        
+                        <div class="space-y-4">
+                            <template x-for="ref in (activeEvent ? activeEvent.references : [])" :key="ref.surah + ref.verses">
+                                <div class="bg-emerald-900 text-white p-5 rounded-2xl border-2 border-holyGold-brand/60 shadow-lg relative overflow-hidden">
+                                    <div class="absolute -right-4 -bottom-4 opacity-10 text-7xl"><i class="fa-solid fa-mosque"></i></div>
+                                    <div class="flex justify-between items-center mb-3">
+                                        <span class="text-xs text-holyGold-brand font-bold flex items-center gap-1 bg-black/20 px-2 py-1 rounded">
+                                            <i class="fa-solid fa-kaaba"></i>
+                                            <span x-text="'سورة ' + ref.surah + ' : الآية ' + ref.verses"></span>
+                                        </span>
+                                        <button 
+                                            @click="copyText(ref.text + ' [سورة ' + ref.surah + ': ' + ref.verses + ']')"
+                                            class="text-xs text-emerald-100 hover:text-white bg-white/10 border border-white/20 px-2.5 py-1 rounded transition flex items-center gap-1.5 shadow-sm"
+                                        >
+                                            <i class="fa-regular fa-copy"></i>
+                                            <span>نسخ هذه الآية</span>
+                                        </button>
+                                    </div>
+                                    <p class="quran-verse text-right text-white text-lg leading-loose font-serif font-bold text-center py-2" x-text="ref.text"></p>
+                                </div>
+                            </template>
+                        </div>
+                    </div>
+
+                    <!-- Detailed explanation -->
+                    <div>
+                        <h4 class="text-xs font-semibold text-slate-400 mb-2 uppercase tracking-wide">بيان وتفصيل وتحليل الحدث:</h4>
+                        <p class="text-slate-700 leading-relaxed text-sm text-justify" x-text="activeEvent ? activeEvent.details : ''"></p>
+                    </div>
+
+                    <!-- Highlighted Tip / Quranic lesson context -->
+                    <div class="p-4 bg-emerald-50 rounded-xl border border-emerald-100 flex items-start gap-3">
+                        <span class="text-emerald-700 mt-1"><i class="fa-solid fa-circle-info"></i></span>
+                        <div class="text-xs text-emerald-800 leading-relaxed">
+                            <strong class="font-bold">فائدة تدبرية:</strong> تتبع الآيات المذكورة وتدبر نصوصها يدعم تنمية الوعي التاريخي والقرآني للمسلم، ويمكنك دائماً العودة إلى الملف المنهجي الأصلي <span class="font-bold text-holyEmerald-brand font-serif">"الأُنسُ والسلوى في قصة كليم الله موسى.pdf"</span> للحصول على معلومات ربط متقدمة.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer of modal -->
+                <div class="bg-slate-50 px-6 py-4 border-t border-slate-100 flex justify-between items-center">
+                    <span class="text-[11px] text-slate-400" x-text="'كليم الله موسى - خطوة رقم ' + (activeEvent ? activeEvent.step : '')"></span>
+                    <button @click="closeModal()" class="px-4 py-2 bg-holyEmerald-brand hover:bg-holyEmerald-800 text-white text-xs font-bold rounded-lg transition shadow-sm">
+                        إغلاق النافذة
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Notification toast box -->
+        <div 
+            x-show="showToast" 
+            x-transition:enter="transition ease-out duration-300"
+            x-transition:enter-start="opacity-0 translate-y-4"
+            x-transition:enter-end="opacity-100 translate-y-0"
+            x-transition:leave="transition ease-in duration-200"
+            x-transition:leave-start="opacity-100 translate-y-0"
+            x-transition:leave-end="opacity-0 translate-y-4"
+            class="fixed bottom-5 left-5 z-50 bg-slate-900 text-white px-4 py-3 rounded-xl shadow-xl border border-slate-800 flex items-center gap-2 text-xs"
+            style="display: none;"
+        >
+            <i class="fa-solid fa-check text-green-400"></i>
+            <span x-text="toastMessage"></span>
+        </div>
+
+        <!-- Footer Information Block (With references and compiler credit) -->
+        <footer class="bg-holyEmerald-900 text-slate-300 border-t-2 border-holyGold-brand py-8 mt-12">
+            <div class="max-w-6xl mx-auto px-4 text-center space-y-4">
+                <div class="flex justify-center items-center gap-2 text-holyGold-brand font-serif text-lg font-bold">
+                    <span>⚜️</span>
+                    <span>الأنس والسلوى في قصة كليم الله موسى</span>
+                    <span>⚜️</span>
+                </div>
+                <p class="text-xs text-slate-400 max-w-xl mx-auto leading-relaxed">
+                    هذا العمل الإنفوجرافيكي التفاعلي هو رصد لتبسيط وتدبر قصة كليم الله موسى عليه السلام وبني إسرائيل في الآيات التنزيلية، ومستند بشكل أساسي إلى ملف <span class="text-holyGold-brand font-bold">"الأُنسُ والسلوى في قصة كليم الله موسى.pdf"</span>.
+                </p>
+                <div class="pt-4 border-t border-emerald-950 text-[11px] text-slate-500 flex flex-col sm:flex-row justify-between items-center gap-3">
+                    <span>جميع الحقوق متاحة لكل مسلم ومستفيد للتدبر والتعلم • جرى النشر والتدقيق 2026م</span>
+                    <div class="flex items-center gap-1.5 text-holyGold-brand">
+                        <span>جمع وإعداد وبحث:</span>
+                        <span class="font-bold text-white">الأستاذ أنس القحطاني</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <script>
+        function infographicApp() {
+            return {
+                viewMode: 'timeline', // 'timeline' or 'grid'
+                searchQuery: '',
+                selectedSurah: '',
+                modalOpen: false,
+                activeEvent: null,
+                activeEventPhase: null,
+                showToast: false,
+                toastMessage: '',
+
+                // 34 Events fully mapped with all verses text for every single source!
+                data: [
+                    {
+                        id: 1,
+                        title: "منذ الطفولة وحتى التكليف",
+                        description: "فترة النشأة والتربية والهروب إلى مدين وحياته هناك قبل الرسالة",
+                        icon: "fa-baby",
+                        accentColor: "from-teal-600 to-emerald-600",
+                        events: [
+                            {
+                                id: "e1",
+                                step: 1,
+                                title: "قذف أمه له في اليم وحياته في قصر فرعون",
+                                summary: "مرحلة الطفولة العجيبة، إلهام أمه بإلقائه في النيل، التقاطه وحفظه بقصر فرعون ودور أخته الفعّال لإرجاعه لأمه كي تقر عينها.",
+                                details: "نشأ موسى عليه السلام في بيئة غير عادية؛ حيث أوحى الله لأمه المضطربة خوفاً عليه من بطش فرعون بأن تلقيه في صندوق بالنيل. يشاء الله أن تلتقطه عائلة فرعون، ليعيش ربيباً في قصر عدوه اللدود. وتتدخل أخته بذكاء لترشد القصر إلى مرضعته الأصلية (أمه) بعد امتناعه عن قبول المرضعات الأخرى.",
+                                references: [
+                                    { 
+                                        surah: "القصص", 
+                                        verses: "7", 
+                                        text: "«وَأَوْحَيْنَا إِلَىٰ أُمِّ مُوسَىٰ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِي الْيَمِّ وَلَا تَخَافِي وَلَا تَحْزَنِي ۖ إِنَّا رَادُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ الْمُرْسَلِينَ»" 
+                                    },
+                                    { 
+                                        surah: "طه", 
+                                        verses: "38-39", 
+                                        text: "«إِذْ أَوْحَيْنَا إِلَىٰ أُمِّكَ مَا يُوحَىٰ * أَنِ اقْذِفِيهِ فِي التَّابُوتِ فَاقْذِفِيهِ فِي الْيَمِّ فَلْيُلْقِهِ الْيَمُّ بِالسَّاحِلِ يَأْخُذْهُ عَدُوٌّ لِّي وَعَدُوٌّ لَّهُ ۚ وَأَلْقَيْتُ عَلَيْكَ مَحَبَّةً مِّنِّي وَلِتُصْنَعَ عَلَىٰ عَيْنِي»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e2",
+                                step: 2,
+                                title: "قتله القبطي خطأً والفرار إلى مدين",
+                                summary: "موقف القتل غير المتعمد لأحد أتباع فرعون، واستشعار الخطر الذي دفعه للخروج والهروب خائفاً يترقب نحو أرض مدين.",
+                                details: "دخل موسى المدينة في وقت غفلة من أهلها فوجد رجلين يقتتلان، أحدهما من شيعته والآخر من عدوه القبطي. انتصر موسى للذي من شيعته فوكز القبطي فقضى عليه دون قصد القتل. لما علم بتآمر ملأ فرعون لقتله قصاصاً، قرر الفرار والرحيل وحيداً دون زاد باتجاه مدين.",
+                                references: [
+                                    { 
+                                        surah: "القصص", 
+                                        verses: "15", 
+                                        text: "«وَدَخَلَ الْمَدِينَةَ عَلَىٰ حِينِ غَفْلَةٍ مِّنْ أَهْلِهَا فَوَجَدَ فِيهَا رَجُلَيْنِ يَقْتَتِلَانِ هَٰذَا مِن شِيعَتِهِ وَهَٰذَا مِنْ عَدُوِّهِ ۖ فَاسْتَغَاثَهُ الَّذِي مِن شِيعَتِهِ عَلَى الَّذِي مِنْ عَدُوِّهِ فَوَكَزَهُ مُوسَىٰ فَقَضَىٰ عَلَيْهِ ۖ قَالَ هَٰذَا مِنْ عَمَلِ الشَّيْطَانِ ۖ إِنَّهُ عَدُوٌّ مُّضِلٌّ مُّبِينٌ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e3",
+                                step: 3,
+                                title: "سقي الفتاتين والزواج في مدين",
+                                summary: "مروءته عند بئر مدين، سقاية الأغنام للفتاتين، والعمل مع والدهما الصالح ثمان أو عشر سنين مهراً لزواجه.",
+                                details: "عند وصوله بئر ماء بمدين، وجد الرعاء يسقون ووجد فتاتين تذودان غنمهما حياءً. بادر بدافع الشهامة والمروءة بسقيا غنمهما ثم تولى إلى الظل داعياً ربه. شكر الوالد الصالح صنيعه، وعرض عليه العمل أجيراً لثمانية حجج أو عشر مقابل تزويجه إحدى ابنتيه.",
+                                references: [
+                                    { 
+                                        surah: "القصص", 
+                                        verses: "24", 
+                                        text: "«فَسَقَىٰ لَهُمَا ثُمَّ تَوَلَّىٰ إِلَى الظِّلِّ فَقَالَ رَبِّ إِنِّي لِمَا أَنزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ»" 
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        id: 2,
+                        title: "مرحلة التكليف إلى هلاك فرعون",
+                        description: "البداية الحقيقية للرسالة، الصدام الإيماني مع الطاغية، ونهاية الحقبة الفرعونية",
+                        icon: "fa-fire",
+                        accentColor: "from-amber-600 to-red-600",
+                        events: [
+                            {
+                                id: "e4",
+                                step: 4,
+                                title: "التكليف الإلهي بجانب الطور",
+                                summary: "اللقاء الأول بالذات الإلهية بوادي طوى، تلقي الرسالة والهدى ودعم المعجزتين (العصا واليد).",
+                                details: "أثاء رحلته عائداً بأهله، أبصر موسى ناراً بجانب جبل الطور. فلما أتاها نودي في الوادي المقدس طوى بالتكليف والرسالة من الله عز وجل. وهناك منحه الله معجزتين عظيمتين حسيتين هما: تحول عصاه إلى حية تسعى، وخروج يده بيضاء من غير سوء.",
+                                references: [
+                                    { 
+                                        surah: "القصص", 
+                                        verses: "30", 
+                                        text: "«فَلَمَّا أَتَاهَا نُودِيَ مِن شَاطِئِ الْوَادِ الْأَيْمَنِ فِي الْبُقْعَةِ الْمُبَارَكَةِ مِنَ الشَّجَرَةِ أَن يَا مُوسَىٰ إِنِّي أَنَا اللَّهُ رَبُّ الْعَالَمِينَ»" 
+                                    },
+                                    { 
+                                        surah: "طه", 
+                                        verses: "11-13", 
+                                        text: "«فَلَمَّا أَتَاهَا نُودِيَ يَا مُوسَىٰ * إِنِّي أَنَا رَبُّكَ فَاخْلَعْ نَعْلَيْكَ ۖ إِنَّكَ بِالْوَادِ الْمُقَدَّسِ طُوًى * وَأَنَا اخْتَرْتُكَ فَاسْتَمِع * لِمَا يُوحَىٰ»" 
+                                    },
+                                    { 
+                                        surah: "النمل", 
+                                        verses: "9", 
+                                        text: "«يَا مُوسَىٰ إِنَّهُ أَنَا اللَّهُ الْعَزِيزُ الْحَكِيمُ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e5",
+                                step: 5,
+                                title: "تكليف هارون عليه السلام سنداً له",
+                                summary: "استجابة دعاء موسى بإشراك أخيه هارون في الرسالة والوزارة ليكون فصيحاً مسانداً له في الخطاب.",
+                                details: "شعر موسى بجسامة وعظمة المهمة فدعا الله أن يشرح صدره وييسر أمره، وطلب الاستعانة بأخيه هارون ليكون عوناً ووزيراً له، نظراً لفصاحته اللغوية وحسن بيانه وقدرته على الإقناع، فاستجاب الله لدعائه وعضده بأخيه.",
+                                references: [
+                                    { 
+                                        surah: "طه", 
+                                        verses: "29-32", 
+                                        text: "«وَاجْعَل لِّي وَزِيرًا مِّنْ أَهْلِي * هَارُونَ أَخِي * اشْدُدْ بِهِ أَزْرِي * وَأَشْرِكْهُ فِي أَمْرِي»" 
+                                    },
+                                    { 
+                                        surah: "القصص", 
+                                        verses: "34", 
+                                        text: "«وَأَخِي هَارُونُ هُوَ أَفْصَحُ مِنِّي لِسَانًا فَأَرْسِلْهُ مَعِيَ رِدْءًا يُصَدِّقُنِي ۖ إِنِّي أَخافُ أَن يُكَذِّبُونِ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e6",
+                                step: 6,
+                                title: "دعوة فرعون ومحاورته بالمعجزات",
+                                summary: "بداية المواجهة الصريحة مع فرعون، تقديم البينات، والمطالبة الصارمة بإرسال بني إسرائيل.",
+                                details: "توجه موسى وهارون إلى فرعون في قصره، وخاضا معه محاورة عظيمة تدعو للتوحيد وتحرير مستضعفي بني إسرائيل. قوبلت الدعوة بإنكار فرعون وادعائه الألوهية، فكشف له موسى عن المعجزتين الظاهرتين (العصا واليد البهية).",
+                                references: [
+                                    { 
+                                        surah: "الأعراف", 
+                                        verses: "104", 
+                                        text: "«وَقَالَ مُوسَىٰ يَا فِرْعَوْنُ إِنِّي رَسُولٌ مِّن رَّبِّ الْعَالَمِينَ»" 
+                                    },
+                                    { 
+                                        surah: "يونس", 
+                                        verses: "75", 
+                                        text: "«ثُمَّ بَعَثْنَا مِن بَعْدِهِم مُّوسَىٰ وَهَارُونَ إِلَىٰ فِرْعَوْنَ وَمَلَئِهِ بِآيَاتِنَا فَاسْتَكْبَرُوا وَكَانُوا قَوْمًا مُّجْرِمِينَ»" 
+                                    },
+                                    { 
+                                        surah: "طه", 
+                                        verses: "43-44", 
+                                        text: "«اذْهَبَا إِلَىٰ فِرْعَوْنَ إِنَّهُ طَغَىٰ * فَقُولَا لَهُ قَوْلًا لَّيِّنًا لَّعَلَّهُ يَتَذَكَّرُ أَوْ يَخْشَىٰ»" 
+                                    },
+                                    { 
+                                        surah: "الشعراء", 
+                                        verses: "16-17", 
+                                        text: "«فَأْتِيَا فِرْعَوْنَ فَقُولَا إِنَّا رَسُولُ رَبِّ الْعَالَمِينَ * أَنْ أَرْسِلْ مَعَنَا بَنِي إِسْرَائِيلَ»" 
+                                    },
+                                    { 
+                                        surah: "الدخان", 
+                                        verses: "18", 
+                                        text: "«أَنْ أَدُّوا إِلَيَّ عِبَادَ اللَّهِ ۖ إِنِّي لَكُمْ رَسُولٌ أَمِينٌ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e7",
+                                step: 7,
+                                title: "المواجهة الكبرى مع السحرة وإيمانهم",
+                                summary: "يوم الزينة، المواجهة الإعجازية الفاصلة بين الحق الممثل بعصا موسى وسحر السحرة، وإعلان السحرة إيمانهم بالرب الأعلى.",
+                                details: "حشد فرعون أمهر السحرة لإبطال معجزة موسى في يوم حفل الزينة الشهير. ألقى السحرة حبالهم وعصيهم فسحروا أعين الناس واسترهبوهم، فأوحى الله إلى موسى أن يلقي عصاه، فإذا بها تبتلع كل ما صنعوا من إفك. أدرك السحرة أن هذا ليس سحراً بل معجزة إلهية، فخروا ساجدين.",
+                                references: [
+                                    { 
+                                        surah: "الأعراف", 
+                                        verses: "120", 
+                                        text: "«وَأُلْقِيَ السَّحَرَةُ سَاجِدِينَ»" 
+                                    },
+                                    { 
+                                        surah: "يونس", 
+                                        verses: "81", 
+                                        text: "«فَلَمَّا أَلْقَوْا قَالَ مُوسَىٰ مَا جِئْتُم بِهِ السِّحْرُ ۖ إِنَّ اللَّهَ سَيُبْطِلُهُ ۖ إِنَّ اللَّهَ لَا يُصْلِحُ عَمَلَ الْمُفْسِدِينَ»" 
+                                    },
+                                    { 
+                                        surah: "طه", 
+                                        verses: "70", 
+                                        text: "«فَأُلْقِيَ السَّحَرَةُ سُجَّدًا قَالُوا آمَنَّا بِرَبِّ هَارُونَ وَمُوسَىٰ»" 
+                                    },
+                                    { 
+                                        surah: "الشعراء", 
+                                        verses: "46", 
+                                        text: "«فَأُلْقِيَ السَّحَرَةُ سَاجِدِينَ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e8",
+                                step: 8,
+                                title: "عقاب فرعون للسحرة وثباتهم",
+                                summary: "تهديد السحرة بالصلب وتقطيع الأطراف، وثباتهم البطولي الرائع مفضلين نعيم الآخرة على الملك الفاني.",
+                                details: "استشاط فرعون غضباً من إيمان السحرة المفاجئ دون إذنه، وهددهم بأبشع العقوبات البدنية والتشويه والصلب في جذوع النخل. واجه السحرة هذا الطغيان بثبات ويقين مذهل، معلنين تفضيلهم ما عند الله الباقي على عرض الدنيا الزائل.",
+                                references: [
+                                    { 
+                                        surah: "الأعراف", 
+                                        verses: "126", 
+                                        text: "«وَمَا تَنقِمُ مِنَّا إِلَّا أَنْ آمَنَّا بِآيَاتِ رَبِّنَا لَمَّا جَاءَتْنَا ۖ رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَتَوَفَّنَا مُسْلِمِينَ»" 
+                                    },
+                                    { 
+                                        surah: "طه", 
+                                        verses: "72", 
+                                        text: "«قَالُوا لَن نُّؤْثِرَكَ عَلَىٰ مَا جَاءَنَا مِنَ الْبَيِّنَاتِ وَالَّذِي فَطَرَنَا ۖ فَاقْضِ مَا أَنتَ قَاضٍ ۖ إِنَّمَا تَقْضِي هَٰذِهِ الْحَيَاةَ الدُّنْيَا»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e9",
+                                step: 9,
+                                title: "المؤمنون الآخرون من آل فرعون",
+                                summary: "بروز مؤمنين خفية: ذرية من بني إسرائيل، زوجة فرعون آسية بنت مزاحم، والرجل المؤمن الكاتم لإيمانه.",
+                                details: "برغم البطش الشديد، ظهرت ومضات إيمانية في مجتمع فرعون؛ فآمنت طائفة قليلة من ذرية بني إسرائيل خوفاً، وآمنت السيدة العظيمة آسية زوجة الطاغية ضاربةً مثلاً خالداً للمؤمنين، كما ظهر رجل من حاشية فرعون والملأ يكتم إيمانه ليدافع بذكاء عن موسى.",
+                                references: [
+                                    { 
+                                        surah: "يونس", 
+                                        verses: "83", 
+                                        text: "«فَمَا آمَنَ لِمُوسَىٰ إِلَّا ذُرِّيَّةٌ مِّن قَوْمِهِ عَلَىٰ خَوْفٍ مِّن فِرْعَوْنَ وَمَلَئِهِمْ أَن يَفْتِنَهُمْ»" 
+                                    },
+                                    { 
+                                        surah: "التحريم", 
+                                        verses: "11", 
+                                        text: "«وَضَرَبَ اللَّهُ مَثَلًا لِّلَّذِينَ آمَنُوا امْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ابْنِ لِي عِندَكَ بَيْتًا فِي الْجَنَّةِ وَنَجِّنِي مِن فِرْعَوْنَ وَعَمَلِهِ وَنَجِّنِي مِنَ الْقَوْمِ الظَّالِمِينَ»" 
+                                    },
+                                    { 
+                                        surah: "غافر", 
+                                        verses: "28", 
+                                        text: "«وَقَالَ رَجُلٌ مُّؤْمِنٌ مِّنْ آلِ فِرْعَوْنَ يَكْتُمُ إِيمَانَهُ أَتَقْتُلُونَ رَجُلًا أَن يقولَ رَبِّيَ اللَّهُ وَقدْ جَاءَكُم بِالْبَيِّنَاتِ مِن رَّبِّكُمْ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e10",
+                                step: 10,
+                                title: "حوار ونصح مؤمن آل فرعون لقومه",
+                                summary: "المحاورة المنطقية والخطاب البليغ الذي وجهه الرجل المؤمن لقومه تحذيراً من عاقبة المكذبين بالأمم السابقة.",
+                                details: "ألقى المؤمن الكاتم لإيمانه في بلاط فرعون خطاباً تاريخياً هادئاً ومتزناً، محذراً فرعون وملأه من مغبة قتل موسى، ومذكراً إياهم بآثار الأمم السابقة كقوم نوح وعاد وثمود ومسار سيدنا يوسف من قبلهم.",
+                                references: [
+                                    { 
+                                        surah: "غافر", 
+                                        verses: "30", 
+                                        text: "«وَقَالَ الَّذِي آمَنَ يَا قَوْمِ إِنِّي أَخَافُ عَلَيْكُم مِّثْلَ يَوْمِ الْأَحْزَابِ»" 
+                                    },
+                                    { 
+                                        surah: "غافر", 
+                                        verses: "38", 
+                                        text: "«وَقَالَ الَّذِي آمَنَ يَا قَوْمِ اتَّبِعُونِ أَهْدِكُمْ سَبِيلَ الرَّشَادِ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e11",
+                                step: 11,
+                                title: "قصة قارون وبغيه وهلاكه",
+                                summary: "فتنة الثراء والجاه المالي لقارون، جحوده لنعم ربه وبغيه على قومه، وعقابه بالخسف مع داره الأرض.",
+                                details: "كان قارون من قوم موسى لكنه بغى عليهم بما أوتي من كنز عظيم يعجز الأقوياء عن حمل مفاتحه. بدلاً من الشكر والتواضع، تباهى بماله ونسبه لقدرته الخاصة، فخسف الله به وبداره الأرض، ليكون عبرة لمن يغتر بالدنيا.",
+                                references: [
+                                    { 
+                                        surah: "القصص", 
+                                        verses: "76", 
+                                        text: "«۞ إِنَّ قَارُونَ كَانَ مِن قَوْمِ مُوسَىٰ فَبَغَىٰ عَلَيْهِمْ ۖ وَآتَيْنَاهُ مِنَ الْكُنُوزِ مَا إِنَّ مَفَاتِحَهُ لَتَنُوءُ بِالْعُصْبَةِ أُولِي الْقُوَّةِ»" 
+                                    },
+                                    { 
+                                        surah: "العنكبوت", 
+                                        verses: "39", 
+                                        text: "«وَقَارُونَ وَفِرْعَوْنَ وَهَامَانَ ۖ وَلَقَدْ جَاءَهُم مُّوسَىٰ بِالْبَيِّنَاتِ فَاسْتَكْبَرُوا فِي الْأَرْضِ وَمَا كَانُوا سَابِقِينَ»" 
+                                    },
+                                    { 
+                                        surah: "غافر", 
+                                        verses: "24", 
+                                        text: "«إِلَىٰ فِرْعَوْنَ وَهَامَانَ وَقَارُونَ فَقَالُوا سَاحِرٌ كَذَّابٌ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e12",
+                                step: 12,
+                                title: "دور هامان في التآمر والبناء",
+                                summary: "مساهمة هامان وزير فرعون في التضليل وبناء صرح ضخم كاذب لتحدي رب موسى.",
+                                details: "مثّل هامان الذراع الوزاري والتنفيذي لطغيان فرعون؛ حيث أمره ببناء صرح شاهق لعله يبلغ أسباب السماوات فيطلع إلى إله موسى، في محاولة هزلية تضليلية للعامة لتكذيب رسالة التوحيد.",
+                                references: [
+                                    { 
+                                        surah: "القصص", 
+                                        verses: "38", 
+                                        text: "«وَقَالَ فِرْعَوْنُ يَا أَيُّهَا الْمَلَأُ مَا عَلِمْتُ لَكُم مِّنْ إِلَٰهٍ غَيْرِي فَأَوْقِدْ لِي يَا هَامَانُ عَلَى الطِّينِ فَاجْعَل لِّي صَرْحًا لَّعَلِّي أَطَّلِعُ إِلَىٰ إِلَٰهِ مُوسَىٰ»" 
+                                    },
+                                    { 
+                                        surah: "غافر", 
+                                        verses: "36", 
+                                        text: "«وَقَالَ فِرْعَوْنُ يَا هَامَانُ ابْنِ لِي صَرْحًا لَّعَلِّي أَبْلُغُ الْأَسْبَابَ»" 
+                                    },
+                                    { 
+                                        surah: "العنكبوت", 
+                                        verses: "39", 
+                                        text: "«وَقَارُونَ وَفِرْعَوْنَ وَهَامَانَ ۖ وَلَقَدْ جَاءَهُم مُّوسَىٰ بِالْبَيِّنَاتِ فَاسْتَكْبَرُوا فِي الْأَرْضِ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e13",
+                                step: 13,
+                                title: "الآيات التسع المتعاقبة على فرعون",
+                                summary: "نزول العقوبات المبرمة بالتدريج (الطوفان، الجراد، القمل، الضفادع، الدم...) لعلهم يرجعون.",
+                                details: "أرسل الله على فرعون وقومه تسع آيات بينات كعقوبات كونية وتنبيهات مستمرة لعلهم يتوبون: السنين ونقص الثمرات، الطوفان العارم، الجراد المهلك، القمل، الضفادع، والدم كعقاب في مياه شربهم، ولكنهم استكبروا.",
+                                references: [
+                                    { 
+                                        surah: "الأعراف", 
+                                        verses: "133", 
+                                        text: "«فَأَرْسَلْنَا عَلَيْهِمُ الطُّوفَانَ وَالْجَرَادَ وَالْقُمَّلَ وَالضَّفَادِعَ وَالدَّمَ آيَاتٍ مُّفَصَّلَاتٍ فَاسْتَكْبَرُوا وَكَانُوا قَوْمًا مُّجْرِمِينَ»" 
+                                    },
+                                    { 
+                                        surah: "الإسراء", 
+                                        verses: "101", 
+                                        text: "«وَلَقَدْ آتَيْنَا مُوسَىٰ تِسْعَ آيَاتٍ بَيِّنَاتٍ ۖ فَاسْأَلْ بَنِي إِسْرَائِيلَ إِذْ جَاءَهُمْ»" 
+                                    },
+                                    { 
+                                        surah: "النمل", 
+                                        verses: "12", 
+                                        text: "«وَأَدْخِلْ يَدَكَ فِي جَيْبِكَ تَخْرُجْ بَيْضَاءَ مِنْ غَيْرِ سُوءٍ ۖ فِي تِسْعِ آآيَاتٍ إِلَىٰ فِرْعَوْنَ وَقَوْمِهِ»" 
+                                    },
+                                    { 
+                                        surah: "الزخرف", 
+                                        verses: "48", 
+                                        text: "«وَمَا نُرِيهِم مِّنْ آيَةٍ إِلَّا هِيَ أَكْبَرُ مِنْ أُخْتِهَا ۖ وَأَخَذْنَاهُم بِالْعَذَابِ لَعَلَّهُمْ يَرْجِعُونَ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e14",
+                                step: 14,
+                                title: "طغيان فرعون والقتل الثاني للمواليد",
+                                summary: "اشتداد الأذى على بني إسرائيل بإعادة قتل أبنائهم لإحباط معنوياتهم وصد الناس عن موسى.",
+                                details: "لم تزد الآيات فرعون إلا استكباراً وجحوداً، فأمر بجولة جديدة وحشية من التقتيل لأبناء بني إسرائيل واستحياء نسائهم لإذلالهم والقضاء على أي دعم لموسى عليه السلام.",
+                                references: [
+                                    { 
+                                        surah: "الزخرف", 
+                                        verses: "51", 
+                                        text: "«وَنَادَىٰ فِرْعَوْنُ فِي قَوْمِهِ قَالَ يَا قَوْمِ أَلَيْسَ لِي مُلْكُ مِصْرَ وَهَٰذِهِ الْأَنْهَارُ تَجْرِي مِن تَحْتِي»" 
+                                    },
+                                    { 
+                                        surah: "الأعراف", 
+                                        verses: "127", 
+                                        text: "«وَقَالَ الْمَلَأُ مِن قَوْمِ فِرْعَوْنَ أَتَذَرُ مُوسَىٰ وَقَوْمَهُ لِيُفْسِدُوا فِي الْأَرْضِ وَيَذَرَكَ وَآلِهَتَكَ ۖ قَالَ سَنُقَتِّلُ أَبْنَاءَهُمْ وَنَسْتَحْيِي نِسَاءَهُمْ»" 
+                                    },
+                                    { 
+                                        surah: "غافر", 
+                                        verses: "25", 
+                                        text: "«فَلَمَّا جَاءَهُم بِالْحَقِّ مِنْ عِندِنَا قَالُوا اقْتُلُوا أَبْنَاءَ الَّذِينَ آمَنُوا مَعَهُ وَاسْتَحْيُوا نِسَاءَهُمْ ۚ وَمَا كَيْدُ الْكَافِرِينَ إِلَّا فِي ضَلَالٍ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e15",
+                                step: 15,
+                                title: "دعاء موسى على فرعون وأمواله",
+                                summary: "الدعاء النبوي الحاسم على أموال فرعون وأتباعه وتأمين هارون عليه، تمهيداً للنهاية الكبرى.",
+                                details: "لما تيقن موسى من عدم جدوى الدعوة مع فرعون وأنه يضل قومه بماله وجاهه، دعا الله أن يطمس على أموالهم ويشد على قلوبهم فلا يؤمنوا حتى يروا العذاب الأليم، وأمّن أخوه هارون على هذا الدعاء فاستجاب الله لهما.",
+                                references: [
+                                    { 
+                                        surah: "يونس", 
+                                        verses: "88", 
+                                        text: "«وَقَالَ مُوسَىٰ رَبَّنَا إِنَّكَ آتَيْتَ فِرْعَوْنَ وَمَلَأَهُ زِينَةً وَأَمْوَالًا فِي الْحَيَاةِ الدُّنْيَا... رَبَّنَا اطْمِسْ عَلَىٰ أَمْوَالِهِمْ وَاشْدُدْ عَلَىٰ قُلُوبِهِمْ فَلَا يُؤْمِنُوا حَتَّىٰ يَرَوُا الْعَذَابَ الْأَلِيمَ»" 
+                                    },
+                                    { 
+                                        surah: "غافر", 
+                                        verses: "27", 
+                                        text: "«وَقَالَ مُوسَىٰ إِنِّي عُذْتُ بِرَبِّي وَرَبِّكُم مِّن كُلِّ مُتَكَبِّرٍ لَّا يُؤْمِنُ بِيَوْمِ الْحِسَابِ»" 
+                                    },
+                                    { 
+                                        surah: "الدخان", 
+                                        verses: "22", 
+                                        text: "«فَدَعَا رَبَّهُ أَنَّ هَٰؤُلَاءِ قَوْمٌ مُّجْرِمُونَ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e16",
+                                step: 16,
+                                title: "أمر الخروج ومعجزة انفلاق البحر",
+                                summary: "التوجيه الإلهي بالرحيل ليلاً، اللحاق العسكري لفرعون بهم، ضرب البحر بالعصا، وانفلاقه ليكون طريقاً يابساً لنجاة بني إسرائيل.",
+                                details: "أوحى الله لموسى أن يسري بعباده ليلاً هرباً من مصر. تتبع فرعون بجيشه الجرار خط السير، فأدركهم عند شاطئ البحر الأحمر صباحاً. فلما ظن بنو إسرائيل الهلاك المحتوم، أمر الله موسى أن يضرب البحر بعصاه، فانفلق الماء.",
+                                references: [
+                                    { 
+                                        surah: "طه", 
+                                        verses: "77", 
+                                        text: "«وَلَقَدْ أَوْحَيْنَا إِلَىٰ مُوسَىٰ أَنْ أَسْرِ بِعِبَادِي فَاضْرِبْ لَهُمْ طَرِيقًا فِي الْبَحْرِ يَبَسًا لَّا تَخافُ دَرَكًا وَلَا تَخْشَىٰ»" 
+                                    },
+                                    { 
+                                        surah: "الشعراء", 
+                                        verses: "63", 
+                                        text: "«فَأَوْحَيْنَا إِلَىٰ مُوسَىٰ أَنِ اضْرِب بِّعَصَاكَ الْبَحْرَ ۖ فَانفَلَقَ فَكَانَ كُلُّ فِرْقٍ كَالطَّوْدِ الْعَظِيمِ»" 
+                                    },
+                                    { 
+                                        surah: "الدخان", 
+                                        verses: "24", 
+                                        text: "«وَاتْرُكِ الْبَحْرَ رَهْوًا ۖ إِنَّهُمْ جُندٌ مُّغْرَقُونَ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e17",
+                                step: 17,
+                                title: "غرق فرعون وحفظ جسده آية",
+                                summary: "اقتحام فرعون وجيشه البحر المنفلق، إطباق المياه عليهم وهلاكهم، وإعلان توبته اليائسة وحفظ بدنه للذكرى.",
+                                details: "أراد فرعون اللحاق بهم بصلف فاقتحم المسار المنفلق، فلما تكامل الجيش داخله، أمر الله البحر فانطبق عليهم طوفاناً مغرقاً. وفي لحظات موته الأخيرة، أعلن فرعون إيمانه برب موسى ولكن بعد فوات الأوان، وحفظ الله بدنه من التحلل ليكون آية وعبرة للأجيال.",
+                                references: [
+                                    { 
+                                        surah: "يونس", 
+                                        verses: "92", 
+                                        text: "«فَالْيَوْمَ نُنَجِّيكَ بِبَدَنِكَ لِتَكُونَ لِمَنْ خَلْفَكَ آآيَةً ۚ وَإِنَّ كَثِيرًا مِّنَ النَّاسِ عَنْ آيَاتِنَا لَغَافِلُونَ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e18",
+                                step: 18,
+                                title: "نهاية العهد الفرعوني ومآلهم بالآخرة",
+                                summary: "مآل فرعون وقومه في جهنم يوم القيامة، وتوريث المستضعفين لملكهم وديارهم.",
+                                details: "انتهت أسطورة فرعون وجبروته، وورث الله الأرض والمساكن والحدائق والعيون لبني إسرائيل المستضعفين. أما فرعون وقومه، فيعرضون على النار غدواً وعشياً، ويوم القيامة يقود فرعون قومه إلى النار.",
+                                references: [
+                                    { 
+                                        surah: "الأعراف", 
+                                        verses: "137", 
+                                        text: "«وَأَوْرَثْنَا الْقَوْمَ الَّذِينَ كَانُوا يُسْتَضْعَفُونَ مَشَارِقَ الْأَرْضِ وَمَغَارِبَهَا الَّتِي بَارَكْنَا فِيهَا»" 
+                                    },
+                                    { 
+                                        surah: "القصص", 
+                                        verses: "40", 
+                                        text: "«فَأَخَذْنَاهُ وَجُنُودَهُ فَنَبَذْنَاهُمْ فِي الْيَمِّ ۖ فَانظُرْ كَيْفَ كَانَ عَاقِبَةُ الظَّالِمِينَ»" 
+                                    },
+                                    { 
+                                        surah: "الشعراء", 
+                                        verses: "59", 
+                                        text: "«كَذَٰلِكَ وَأَوْرَثْنَاهَا بَنِي إِسْرَائِيلَ»" 
+                                    },
+                                    { 
+                                        surah: "الدخان", 
+                                        verses: "25", 
+                                        text: "«كَمْ تَرَكُوا مِن جَنَّاتٍ وَعُيُونٍ»" 
+                                    },
+                                    { 
+                                        surah: "هود", 
+                                        verses: "98", 
+                                        text: "«يَقْدُمُ قَوْمَهُ يَوْمَ الْقِيَامَةِ فَأَوْرَدَهُمُ النَّارَ ۖ وَبِئْسَ الْوِرْدُ الْمَوْرُودُ»" 
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        id: 3,
+                        title: "موسى عليه السلام مع بني إسرائيل",
+                        description: "فترة التيه في الصحراء، العناد والتمرد المتكرر، والتربية العقدية والتشريعية",
+                        icon: "fa-users-line",
+                        accentColor: "from-blue-600 to-indigo-600",
+                        events: [
+                            {
+                                id: "e19",
+                                step: 19,
+                                title: "طلب عبادة الأصنام فور النجاة",
+                                summary: "مرورهم على قوم يعكفون على أصنام ومطالبتهم الفورية لموسى بصناعة إله لهم كالأصنام!",
+                                details: "بعد معجزة النجاة الساحقة ورؤية غرق عدوهم، مر بنو إسرائيل بقوم يعبدون أصناماً لهم، وبدلاف من ترسيخ التوحيد، سألوا موسى بجهل وجفاء كبيرين: 'اجعل لنا إلهاً كما لهم آلهة'، فزجرهم موسى مبيناً لهم جهلهم المطبق وفساد عقولهم.",
+                                references: [
+                                    { 
+                                        surah: "الأعراف", 
+                                        verses: "138", 
+                                        text: "«وَجَاوَزْنَا بِبَنِي إِسْرَائِيلَ الْبَحْرَ فَأَتَوْا عَلَىٰ قَوْمٍ يَعْكُفُونَ عَلَىٰ أَصْنَامٍ لَّهُمْ ۚ قَالُوا يَا مُوسَى اجْعَل لَّنَا إِلَٰهًا كَمَا لَهُمْ آلِهَةٌ ۚ قَالَ إِنَّكُمْ قَوْمٌ تَجْهَلُونَ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e20",
+                                step: 20,
+                                title: "مواعدة الرب وتلقي الألواح",
+                                summary: "ميقات الأربعين ليلة فوق الطور لتلقي التوراة وهدى بني إسرائيل.",
+                                details: "واعد الله سبحانه وتعالى موسى عليه السلام ثلاثين ليلة وأتمها بعشر فتم ميقات ربه أربعين ليلة، ليستلم خلالها الألواح المكتوبة التي تحتوي على التوراة والتفصيل لكل شيء موعظة وبشرى، واستخلف موسى في غيبته أخاه هارون.",
+                                references: [
+                                    { 
+                                        surah: "البقرة", 
+                                        verses: "51", 
+                                        text: "«وَإِذْ وَاعَدْنَا مُوسَىٰ أَرْبَعِينَ لَيْلَةً ثُمَّ اتَّخَذْتُمُ الْعِجْلَ مِن بَعْدِهِ وَأَنتُمْ ظَالِمُونَ»" 
+                                    },
+                                    { 
+                                        surah: "الأعراف", 
+                                        verses: "142", 
+                                        text: "«وَوَاعَدْنَا مُوسَىٰ ثَلَاثِينَ لَيْلَةً وَأَتْمَمْنَاهَا بِعَشْرٍ فَتَمَّ مِيقَاتُ رَبِّهِ أَرْبَعِينَ لَيْلَةً»" 
+                                    },
+                                    { 
+                                        surah: "طه", 
+                                        verses: "80", 
+                                        text: "«يَا بَنِي إِسْرَائِيلَ قَدْ أَنجَيْنَاكُم مِّنْ عَدُوِّكُمْ وَوَاعَدْنَاكُمْ جَانِبَ الطُّورِ الْأَيْمَنَ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e21",
+                                step: 21,
+                                title: "فتنة العجل والسامري",
+                                summary: "استغلال السامري لغياب موسى وصناعة عجل جسد له خوار من الذهب، وعبادتهم له وتوبتهم الشاقة.",
+                                details: "أثناء غياب موسى، جمع السامري حلي القوم وصنع منها عجلاً جسداً يصدر صوتاً شبه الخوار، وزعم لهم أنه إلههم وإله موسى. أطاعوه وعكفوا عليه عابدين رغم نصح هارون. عاد موسى غاضباً، وعاقب السامري بالنفي، ودعا بني إسرائيل للتوبة الصعبة.",
+                                references: [
+                                    { 
+                                        surah: "الأعراف", 
+                                        verses: "148", 
+                                        text: "«وَاتَّخَذَ قَوْمُ مُوسَىٰ مِن بَعْدِهِ مِنْ حُلِيِّهِمْ عِجْلًا جَسَدًا لَّهُ خُوَّارٌ»" 
+                                    },
+                                    { 
+                                        surah: "طه", 
+                                        verses: "85", 
+                                        text: "«قَالَ فَإِنَّا قَدْ فَتَنَّا قَوْمَكَ مِن بَعْدِكَ وَأَضَلَّهُمُ السَّامِرِيُّ»" 
+                                    },
+                                    { 
+                                        surah: "البقرة", 
+                                        verses: "54", 
+                                        text: "«وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِ يَا قَوْمِ إِنَّكُمْ ظَلَمْتُمْ أَنفُسَكُم بِاتِّخَاذِكُمُ الْعِجْلَ فَتُوبُوا إِلَىٰ بَارِئِكُمْ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e22",
+                                step: 22,
+                                title: "السبعون رجلاً للميقات والصعق",
+                                summary: "اختيار موسى لسبعين رجلاً للقاء الميقات، طلبهم رؤية الله جهرة، فصعقهم الله ثم أحياهم دعاء موسى.",
+                                details: "اختار موسى سبعين رجلاً من صالحي قومه ليعتذروا عن عبادة العجل، فلما حضروا طغوا وقالوا: 'لن نؤمن لك حتى نرى الله جهرة'، فأخذتهم الرجفة والصاعقة بظلمهم، فبكى موسى تضرعاً لله واستعطفه فأحياهم الله بعد موتهم.",
+                                references: [
+                                    { 
+                                        surah: "الأعراف", 
+                                        verses: "155", 
+                                        text: "«وَاخْتَارَ مُوسَىٰ قَوْمَهُ سَبْعِينَ رَجُلًا لِّمِيقَاتِنَا ۖ فَلَمَّا أَخَذَتْهُمُ الرَّجْفَةُ قَالَ رَبِّ لَوْ شِئْتَ أَهْلَكْتَهُم مِّن قَبْلُ وَإِيَّايَ»" 
+                                    },
+                                    { 
+                                        surah: "البقرة", 
+                                        verses: "55", 
+                                        text: "«وَإِذْ قُلْتُمْ يَا مُوسَىٰ لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى اللَّهَ جَهْرَةً فَأَخَذَتْكُمُ الصَّاعِقَةُ وَأَنتُمْ تَنظُرُونَ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e23",
+                                step: 23,
+                                title: "رفع الطور وأخذ الميثاق الغليظ",
+                                summary: "تهديد مادي ملموس برفع الجبل فوق رؤوسهم كأنه ظلة لإجبارهم على قبول ميثاق التوراة بجد وعزم.",
+                                details: "نظراً لتكرر نكوصهم للعهود، رفع الله فوقهم جبل الطور كأنه سحابة أو ظلة تكاد تسقط على رؤوسهم، وأمروا بأخذ التشريعات والأحكام بقوة وعزم وتذكر ما فيها لعلهم يتقون.",
+                                references: [
+                                    { 
+                                        surah: "البقرة", 
+                                        verses: "63", 
+                                        text: "«وَإِذْ أَخَذْنَا مِيثَاقَكُمْ وَرَفَعْنَا فَوْقَكُمُ الطُّورَ خُذُوا مَا آتَيْنَاكُم بِقُوَّةٍ وَاذْكُرُوا مَا فِيهِ لَعَلَّكُمْ تَتَّقُونَ»" 
+                                    },
+                                    { 
+                                        surah: "الأعراف", 
+                                        verses: "171", 
+                                        text: "«وَإِذْ نَتَقْنَا الْجَبَلَ فَوْقَهُمْ كَأَنَّهُ ظُلَّةٌ وَظَنُّوا أَنَّهُ وَاقِعٌ بِهِمْ خُذُوا مَا آتَيْنَاكُم بِقُوَّةٍ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e24",
+                                step: 24,
+                                title: "رفض دخول الأرض المقدسة والتيه",
+                                summary: "جبنهم عن محاربة الجبارين ببيت المقدس ومقولتهم 'اذهب أنت وربك فقاتلا'، فكان العقاب بالتيه في الصحراء 40 سنة.",
+                                details: "أمرهم موسى بدخول الأرض المقدسة، فرفضوا جبناً وذعراً من العمالقة الجبارين هناك، وقالوا بوقاحة: 'فاذهب أنت وربك فقاتلا إنا ههنا قاعدون'. فدعا عليهم موسى، فحرمها الله عليهم وألقاهم في متاهة بالصحراء يتيهون أربعين سنة.",
+                                references: [
+                                    { 
+                                        surah: "المائدة", 
+                                        verses: "21-26", 
+                                        text: "«يَا قَوْمِ ادْخُلُوا الْأَرْضَ الْمُقَدَّسَةَ الَّتِي كَتَبَ اللَّهُ لَكُمْ... قَالَ فَإِنَّهَا مُحَرَّمَةٌ عَلَيْهِمْ ۚ أَرْبَعِينَ سَنَةً ۚ يَتِيهُونَ فِي الْأَرْضِ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e25",
+                                step: 25,
+                                title: "قصة بلعام بن باعوراء",
+                                summary: "المثل الخالد للعالم الذي آتاه الله العلم فانسلخ منه لاتباع الهوى والشيطان.",
+                                details: "ضرب الله مثلاً برجل آتاه الله علماً واسعاً وآيات بالغة، ولكنه انسلخ من هذا الفضل واتبع هواه ووساوس الشيطان فصار كالكلب يلهث، ويشير المفسرون لتطابقها مع قصة 'بلعام' في عهد تيه بني إسرائيل.",
+                                references: [
+                                    { 
+                                        surah: "الأعراف", 
+                                        verses: "175-176", 
+                                        text: "«وَاتْلُ عَلَيْهِمْ نَبَأَ الَّذِي آتَيْنَاهُ آيَاتِنَا فَانسَلَخَ مِنْهَا فَأَتْبَعَهُ الشَّيْطَانُ فَكَانَ مِنَ الْغَاوِينَ * وَلَوْ شِئْنَا لَرَفَعْنَاهُ بِهَا وَلَٰكِنَّهُ أَخْلَدَ إِلَى الْأَرْضِ وَاتَّبَعَ هَوَاهُ ۚ فَمَثَلُهُ كَمَثَلِ الْكَلْبِ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e26",
+                                step: 26,
+                                title: "الرحمة بالتيه: الغمام، السقيا، والمن والسلوى",
+                                summary: "النعم الإلهية الملازمة لهم في التيه برغم معصيتهم: تظليل الغمام، تفجر مياه الحجر بالعصا، وإنزال المن والسلوى.",
+                                details: "رغم معصيتهم ودخولهم التيه، شملهم الله برحمته؛ فظللهم بالغمام من وهج شمس الصحراء، وأمر موسى فضرب الحجر بعصاه فانفجرت اثنتا عشرة عيناً لكل سبط عين يشربون منها، وأنزل عليهم طعاماً طيباً بارداً كالعسل (المن) وطائراً لذيذاً (السلوى).",
+                                references: [
+                                    { 
+                                        surah: "البقرة", 
+                                        verses: "57", 
+                                        text: "«وَظَلَّلْنَا عَلَيْكُمُ الْغَمَامَ وَأَنزَلْنَا عَلَيْكُمُ الْمَنَّ وَالسَّلْوَىٰ»" 
+                                    },
+                                    { 
+                                        surah: "البقرة", 
+                                        verses: "60", 
+                                        text: "«۞ وَإِذِ اسْتَسْقَىٰ مُوسَىٰ لِقَوْمِهِ فَقُلْنَا اضْرِب بِّعَصَاكَ الْحَجَرَ ۖ فَانفَجَرَتْ مِنْهُ اثْنَتَا عَشْرَةَ عَيْنًا»" 
+                                    },
+                                    { 
+                                        surah: "الأعراف", 
+                                        verses: "160", 
+                                        text: "«وَقَطَّعْنَاهُمُ اثْنَتَيْ عَشْرَةَ أَسْبَاطًا أُمَمًا ۖ وَأَوْحَيْنَا إِلَىٰ مُوسَىٰ إِذِ اسْتَسْقَاهُ قَوْمُهُ أَنِ اضْرِب بِّعَصَاكَ الْحَجَرَ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e27",
+                                step: 27,
+                                title: "قصة البقرة والقتيل",
+                                summary: "التعنت والجدل العقيم في تطبيق أمر ذبح بقرة لكشف قاتل غامض، وإحياء الميت بضرب بدنه بجزء منها.",
+                                details: "وقعت جريمة قتل غامضة في بني إسرائيل وتدافعوا فيها بالاتهام، فأمرهم موسى بوحي الله بذبح بقرة. تعنتوا بالأسئلة الكثيرة العبثية عن سنها ولونها ومواصفاتها، فلما ذبحوها أخيراً، أمرهم بضرب القتيل بجزء منها، فقام حياً وشهد على قاتله ثم مات.",
+                                references: [
+                                    { 
+                                        surah: "البقرة", 
+                                        verses: "67", 
+                                        text: "«وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِ إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تَذْبَحُوا بَقَرَةً ۖ قَالُوا أَتَتَّخِذُنَا هُزُوًا ۖ قَالَ أَعُوذُ بِاللَّهِ أَنْ أَكُونَ مِنَ الْجَاهِلِينَ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e28",
+                                step: 28,
+                                title: "أذى بني إسرائيل لموسى واتهامه",
+                                summary: "صور أذيتهم المتكررة لنبيهم بالقول والافتراء البدني، وتبرئة الله الكاملة له من بهتانهم.",
+                                details: "لم يسلم موسى عليه السلام من ألسنتهم البذيئة وافترائهم؛ فآذوه في بدنه واتهموه بعيوب خلقية فبرأه الله مما قالوا وكان عند الله وجيهاً، كما آذوه بالتمرد والشك في نبوته مراراً.",
+                                references: [
+                                    { 
+                                        surah: "الأحزاب", 
+                                        verses: "69", 
+                                        text: "«يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَكُونُوا كَالَّذِينَ آذَوْا مُوسَىٰ فَبَرَّأَهُ اللَّهُ مِمَّا قَالُوا ۚ وَكَانَ عِندَ اللَّهِ وَجِيهًا»" 
+                                    },
+                                    { 
+                                        surah: "الصف", 
+                                        verses: "5", 
+                                        text: "«وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِ يَا قَوْمِ لِمَ تُؤْذُونَنِي وَقَد تَّعْلَمُونَ أَنِّي رَسُولُ اللَّهِ إِلَيْكُمْ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e29",
+                                step: 29,
+                                title: "رحلة موسى الكبرى مع الخضر",
+                                summary: "طلب موسى للعلم وملازمة العبد الصالح في مجمع البحرين، وتلقي دروس الصبر والحكمة الربانية العميقة.",
+                                details: "انطلق موسى باحثاً عن العبد الصالح (الخضر) ليتعلم منه مما لم يحط به خبراً. اشترط الخضر عليه الصبر وعدم السؤال حتى يحدث له ذكراً. تضمنت الرحلة ثلاثة مواقف مدهشة حيرت موسى: خرق السفينة، قتل الغلام، وإقامة الجدار، ثم كشف الخضر له الحكمة القدرية العميقة.",
+                                references: [
+                                    { 
+                                        surah: "الكهف", 
+                                        verses: "65-66", 
+                                        text: "«فَوَجَدَا عَبْدًا مِّنْ عِبَادِنَا آتَيْنَاهُ رَحْمَةً مِّنْ عِندِنَا وَعَلَّمْنَاهُ مِن لَّدُنَّا عِلْمًا * قَالَ لَهُ مُوسَىٰ هَلْ أَتَّبِعُكَ عَلَىٰ أَن تُعَلِّمَنِ مِمَّا عُلِّمْتَ رُشْدًا»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e30",
+                                step: 30,
+                                title: "موعظة موسى وخطابه الأخير لقومه",
+                                summary: "تذكير موسى لقومه بنعم الله الكبرى والتحذير من عواقب كفر النعمة.",
+                                details: "وعظ موسى بني إسرائيل موعظة بليغة ذكرهم فيها بآلاء الله ونعمه وكيف نجاهم من آل فرعون، وحذرهم من كفر النعمة مبيناً لهم سنن الله الجارية بالأمم الغابرة لعلهم يتفكرون ويشكرون.",
+                                references: [
+                                    { 
+                                        surah: "إبراهيم", 
+                                        verses: "6", 
+                                        text: "«وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِ اذْكُرُوا نِعْمَةَ اللَّهِ عَلَيْكُمْ إِذْ أَنجَاكُم مِّنْ آلِ فِرْعَوْنَ يَسُومُونَكُمْ سُوءَ الْعَذَابِ وَيُذَبِّحُونَ أَبْنَاءَكُمْ وَيَسْتَحْيُونَ نِسَاءَكُمْ»" 
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        id: 4,
+                        title: "بني إسرائيل بعد موسى عليه السلام",
+                        description: "الحقبة اللاحقة للتيه ووفاة موسى، وعصر الملوك والأنبياء وصراعاتهم وعقوباتهم الكونية",
+                        icon: "fa-crown",
+                        accentColor: "from-purple-600 to-pink-600",
+                        events: [
+                            {
+                                id: "e31",
+                                step: 31,
+                                title: "دخول بيت المقدس مع يوشع بن نون",
+                                summary: "وفاة موسى وهارون، انتهاء جيل التيه، دخول الأرض المقدسة ومخالفتهم لقول 'حطة' فاستحقاقهم العقوبة والرجز.",
+                                details: "بعد وفاة موسى وهارون في التيه، قاد الفتى يوشع بن نون الجيل الجديد ففتح بهم الأرض المقدسة. وأُمروا بدخول الباب سجداً قائلين 'حطة' (أي حط عنا ذنوبنا)، فبدلوا القول باستهزاء وقالوا 'حنطة في شعيرة'، فأنزل الله عليهم رجزاً من السماء.",
+                                references: [
+                                    { 
+                                        surah: "البقرة", 
+                                        verses: "58-59", 
+                                        text: "«وَإِذْ قُلْنَا ادْخُلُوا هَٰذِهِ الْقَرْيَةَ فَكُلُوا مِنْهَا حَيْثُ شِئْتُمْ رَغَدًا وَادْخُلُوا الْبَابَ سُجَّدًا وَقُولُوا حِطَّةٌ... فَبَدَّلَ الَّذِينَ ظَلَمُوا قَوْلًا غَيْرَ الَّذِي قِيلَ لَهُمْ فَأَنزَلْنَا عَلَى الَّذِينَ ظَلَمُوا رِجْزًا مِّنَ السَّمَاءِ»" 
+                                    },
+                                    { 
+                                        surah: "الأعراف", 
+                                        verses: "161-162", 
+                                        text: "«وَإِذْ قِيلَ لَهُمُ اسْكُنُوا هَٰذِهِ الْقَرْيَةَ وَكُلُوا مِنْهَا حَيْثُ شِئْتُمْ وَقُولُوا حِطَّةٌ وَادْخُلُوا الْبَابَ سُجَّدًا... فَبَدَّلَ الَّذِينَ ظَلَمُوا قَوْلًا غَيْرَ الَّذِي قِيلَ لَهُمْ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e32",
+                                step: 32,
+                                title: "طالوت وجالوت واستعادة التابوت",
+                                summary: "بروز طالوت ملكاً بطلبهم، استعادة تابوت العهد، وانتصار داود الفتى على الطاغية جالوت.",
+                                details: "سأل بنو إسرائيل نبياً لهم بعد موسى أن يبعث لهم ملكاً يقاتلوا تحت رايته، فاختار الله طالوت. اعترضوا عليه لفقره، فجاءتهم آية ملكه بعودة 'التابوت' تحمله الملائكة وفيه سكينة وبقية مما ترك آل موسى وآل هارون. انتصر طالوت على جالوت وقتل داود الفتى جالوت.",
+                                references: [
+                                    { 
+                                        surah: "البقرة", 
+                                        verses: "248", 
+                                        text: "«وَقَالَ لَهُمْ نَبِيُّهُمْ إِنَّ آيَةَ مُلْكِهِ أَن يَأْتِيَكُمُ التَّابُوتُ فِيهِ سَكِينَةٌ مِّن رَّبِّكُمْ وَبَقِيَّةٌ مِّمَّا تَرَكَ آلُ مُوسَىٰ وَآلُ هَارُونَ تَحْمِلُهُ الْمَلَائِكَةُ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e33",
+                                step: 33,
+                                title: "عصر داود وسليمان الإمبراطوري",
+                                summary: "بلوغ ملك ونبوة بني إسرائيل الذروة الذهبية، وتسخير الرياح والجن لخدمة ملك سليمان العظيم.",
+                                details: "أعطى الله داود وابنه سليمان ملكاً عظيماً لم ينبغ لأحد من بعده؛ فسخر الرياح تجري بأمر سليمان، وعلمه منطق الطير والحيوان وسخر له الإنس والجن يبنون له المحاريب، فكانت تلك الحقبة العصر الذهبي الأقوى لبني إسرائيل تشريعاً وحضارة.",
+                                references: [
+                                    { 
+                                        surah: "ص", 
+                                        verses: "17-40", 
+                                        text: "«اصْبِرْ عَلَىٰ مَا يَقُولُونَ وَاذْكُرْ عَبْدَنَا دَاوُودَ ذَا الْأَيْدِ ۖ إِنهُ أَوَّابٌ»" 
+                                    },
+                                    { 
+                                        surah: "الأنبياء", 
+                                        verses: "79", 
+                                        text: "«فَفَهَّمْنَاهَا سُلَيْمَانَ ۚ وَكُلًّا آتَيْنَا حُكْمًا وَعِلْمًا ۚ وَسَخَّرْنَا مَعَ دَاوُودَ الْجِبَالَ يُسَبِّحْنَ وَالطَّيْرَ»" 
+                                    },
+                                    { 
+                                        surah: "النمل", 
+                                        verses: "15", 
+                                        text: "«وَلَقَدْ آتَيْنَا دَاوُودَ وَسُلَيْمَانَ عِلْمًا ۖ وَقَالَا الْحَمْدُ لِلَّهِ الَّذِي فَضَّلَنَا عَلَىٰ كَثِيرٍ مِّنْ عِبَادِهِ الْمُؤْمِنِينَ»" 
+                                    },
+                                    { 
+                                        surah: "سبأ", 
+                                        verses: "10-12", 
+                                        text: "«وَلَقَدْ آتَيْنَا دَاوُودَ مِنَّا فَضْلًا ۖ يَا جِبَالُ أَوِّبِي مَعَهُ وَالطَّيْرَ ۖ وَأَلَنَّا لَهُ الْحَدِيدَ * وَلِسُلَيْمَانَ الرّيحَ غُدُوُّهَا شَهْرٌ وَرَوَاحُهَا شَهْرٌ»" 
+                                    }
+                                ]
+                            },
+                            {
+                                id: "e34",
+                                step: 34,
+                                title: "عقوبة أصحاب السبت والمسخ",
+                                summary: "الاحتيال على شرع الله بالصيد يوم السبت عبر الحيل الماكرة، وعقابهم الحاسم بالمسخ قردة خاسئين.",
+                                details: "ابتلي أهل قرية ساحلية بتحريم الصيد يوم السبت فكانت الحيتان تأتيهم شرعاً يوم سبتهم وتغيب باقي الأيام. احتالوا بحفر شباك وبرك لتقع الحيتان يوم السبت فيأخذونها يوم الأحد. انقسموا ثلاث فرق، فنجى الله الناهين عن السوء وأخذ الظالمين ومسخهم قردة.",
+                                references: [
+                                    { 
+                                        surah: "البقرة", 
+                                        verses: "65-66", 
+                                        text: "«وَلَقَدْ عَلِمْتُمُ الَّذِينَ اعْتَدَوْا مِنكُمْ فِي السَّبْتِ فَقُلْنَا لَهُمْ كُونُوا قِرَدَةً خَاسِئِينَ * فَجَعَلْنَاهَا نَكَالًا لِّمَا بَيْنَ يَدَيْهَا وَمَا خَلْفَهَا وَمَوْعِظَةً لِّلْمُتَّقِينَ»" 
+                                    },
+                                    { 
+                                        surah: "الأعراف", 
+                                        verses: "163", 
+                                        text: "«وَاسْأَلْهُمْ عَنِ الْقَرْيَةِ الَّتِي كَانَتْ حَاضِرَةَ الْبَحْرِ إِذْ يَعْدُونَ فِي السَّبْتِ إِذْ تَأْتِيهِمْ حِيتَانُهُمْ يَوْمَ سَبْتِهِمْ شُرَّعًا»" 
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+
+                // Methods & Logics
+                getTotalEventsCount() {
+                    let count = 0;
+                    this.data.forEach(phase => count += phase.events.length);
+                    return count;
+                },
+
+                getUniqueSurahsCount() {
+                    let surahs = new Set();
+                    this.data.forEach(phase => {
+                        phase.events.forEach(event => {
+                            event.references.forEach(ref => surahs.add(ref.surah));
+                        });
+                    });
+                    return surahs.size;
+                },
+
+                getSurahList() {
+                    let surahs = new Set();
+                    this.data.forEach(phase => {
+                        phase.events.forEach(event => {
+                            event.references.forEach(ref => surahs.add(ref.surah));
+                        });
+                    });
+                    return Array.from(surahs);
+                },
+
+                getSurahEventCount(surahName) {
+                    let count = 0;
+                    this.data.forEach(phase => {
+                        phase.events.forEach(event => {
+                            let match = event.references.some(ref => ref.surah === surahName);
+                            if (match) count++;
+                        });
+                    });
+                    return count;
+                },
+
+                toggleSurahFilter(surahName) {
+                    if (this.selectedSurah === surahName) {
+                        this.selectedSurah = '';
+                    } else {
+                        this.selectedSurah = surahName;
+                    }
+                },
+
+                resetFilters() {
+                    this.searchQuery = '';
+                    this.selectedSurah = '';
+                },
+
+                isEventMatched(event) {
+                    // Match search query
+                    let matchSearch = true;
+                    if (this.searchQuery.trim() !== '') {
+                        let query = this.searchQuery.toLowerCase();
+                        let inTitle = event.title.toLowerCase().includes(query);
+                        let inSummary = event.summary.toLowerCase().includes(query);
+                        let inDetails = event.details.toLowerCase().includes(query);
+                        
+                        // Check if search query exists in any of the reference texts
+                        let inReferences = event.references.some(ref => ref.text.toLowerCase().includes(query));
+                        matchSearch = inTitle || inSummary || inDetails || inReferences;
+                    }
+
+                    // Match selected Surah
+                    let matchSurah = true;
+                    if (this.selectedSurah !== '') {
+                        matchSurah = event.references.some(ref => ref.surah === this.selectedSurah);
+                    }
+
+                    return matchSearch && matchSurah;
+                },
+
+                phaseHasMatches(phase) {
+                    return phase.events.some(event => this.isEventMatched(event));
+                },
+
+                getFilteredCount() {
+                    let count = 0;
+                    this.data.forEach(phase => {
+                        phase.events.forEach(event => {
+                            if (this.isEventMatched(event)) count++;
+                        });
+                    });
+                    return count;
+                },
+
+                openModal(event, phase) {
+                    this.activeEvent = event;
+                    this.activeEventPhase = phase;
+                    this.modalOpen = true;
+                },
+
+                closeModal() {
+                    this.modalOpen = false;
+                },
+
+                copyText(text) {
+                    const el = document.createElement('textarea');
+                    el.value = text;
+                    document.body.appendChild(el);
+                    el.select();
+                    document.execCommand('copy');
+                    document.body.removeChild(el);
+
+                    // Show success Toast
+                    this.toastMessage = `تم نسخ نص السورة والآية المرجعية بنجاح!`;
+                    this.showToast = true;
+                    setTimeout(() => {
+                        this.showToast = false;
+                    }, 3000);
+                }
+            };
+        }
+    </script>
+</body>
+</html>
